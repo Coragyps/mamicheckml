@@ -1,6 +1,34 @@
+# Entornos virtuales y cachés de Python / Jupyter
 .venv/
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+
+# Datasets y archivos tabulares / pesados (se mantiene la estructura de carpetas)
 *.xlsx
+*.xls
 *.csv
-data/
+*.tsv
+*.parquet
+*.feather
+*.json
+*.jsonl
+*.sqlite
+*.db
+*.zip
+*.tar.gz
+*.7z
+
+# Pesos de modelos pesados
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Archivos temporales o del sistema
+.DS_Store
+Thumbs.db
